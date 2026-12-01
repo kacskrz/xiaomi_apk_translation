@@ -82,6 +82,13 @@
     <string name="ai_already_copy_toast_text">Copied successfully</string>
     <string name="ai_already_insert_toast_text">Inserted original</string>
     <string name="ai_analysis_failed_toast">AI分析失败：%1$s</string>
+    <string name="ai_analyze_canvas_capture_failed">"Couldn't capture canvas: %1$s"</string>
+    <string name="ai_analyze_canvas_failed">Canvas analysis failed: %1$s</string>
+    <string name="ai_analyze_canvas_pages_capped">The note has many pages; only the first %1$d will be analyzed.</string>
+    <string name="ai_analyze_canvas_partial_suffix">"
+(Note: the canvas has a lot of content, so this screenshot may only include part of it.)"</string>
+    <string name="ai_analyze_canvas_prompt">Please analyze this screenshot of my handwritten note canvas: first recognize the text and figures in it, then help me summarize the key points or point out what could be added or improved. If there are to-dos, dates, or other structured information in the image, organize them as well.</string>
+    <string name="ai_analyze_canvas_unavailable">AI assistant is currently unavailable. Try again later.</string>
     <string name="ai_analyzing_no_edit">AI分析中，暂时无法编辑</string>
     <string name="ai_analyzing_no_view">AI分析中，暂时无法查看</string>
     <string name="ai_assistant_empty_hint">今天有什么可以帮到您？</string>
@@ -166,6 +173,7 @@
     <string name="ai_multiple_violations_temporary_ban_title">"You've violated our guidelines and have been temporarily banned from using this feature"</string>
     <string name="ai_no_error">No errors found</string>
     <string name="ai_note_ask_hint_default">总结、润色、对话…</string>
+    <string name="ai_note_initializing_hint">AI 正在准备，请稍后再试</string>
     <string name="ai_ocr_dialog_message">欢迎使用“图片文字提取”。本功能支持从您的图片中识别并提取文字内容。为了获得更优效果，本功能需要收集您的图片信息并联网进行使用。</string>
     <string name="ai_ocr_dialog_title">提示</string>
     <string name="ai_ocr_extracting">云端识别中…</string>
@@ -438,6 +446,7 @@
     <string name="cd_input_voice">开始语音输入</string>
     <string name="cd_layout_exit_fullscreen">退出全屏</string>
     <string name="cd_layout_fullscreen">全屏</string>
+    <string name="cd_math_expression">数学表达式</string>
     <string name="cd_note_ai_source">AI生成</string>
     <string name="cd_note_audio">含录音</string>
     <string name="cd_note_call">通话笔记</string>
@@ -790,6 +799,7 @@
     <string name="creation_shape_edit_stroke_size">Outline weight</string>
     <string name="creation_shape_edit_talkback">Outline</string>
     <string name="creation_tool_ai_pen">AI pen</string>
+    <string name="creation_tool_ask_ai">Ask AI</string>
     <string name="creation_tool_back">Back</string>
     <string name="creation_tool_ballpoint">Ballpoint pen</string>
     <string name="creation_tool_brush">Selected drawing tool</string>
@@ -1075,10 +1085,12 @@
     <string name="error_contact_not_exist">"Contact doesn't exist"</string>
     <string name="error_create_failed">创建失败</string>
     <string name="error_generation_failed">生成失败，请稍后重试</string>
+    <string name="error_handwrite_page_not_exists">页码不存在，当前共 %1$d 页</string>
     <string name="error_hide_empty_note">"Can't hide an empty note"</string>
     <string name="error_icon_content_description">Error</string>
     <string name="error_language_unsupported">暂不支持识别当前语言</string>
     <string name="error_network_unavailable">网络不可用，请检查网络后重试</string>
+    <string name="error_network_unstable">当前网络不稳定，请切换网络后重试</string>
     <string name="error_note_empty">笔记没有内容，请先写入内容后再试</string>
     <string name="error_note_empty_for_clock">"Can't set reminder time for an empty note"</string>
     <string name="error_note_empty_for_send_to_desktop">"Empty notes can't be placed on Home screen"</string>
@@ -1254,6 +1266,8 @@
     <string name="guide_note_title">“笔记”升级期间可能存在的问题指引</string>
     <string name="hand_write_only_support_tablet_editing">Handwritten notes can only be edited on tablets</string>
     <string name="hand_write_syncing">Syncing…</string>
+    <string name="handwrite_ai_qa_dialog_content">欢迎使用“手写笔记AI问答”。“手写笔记AI问答”支持识别您画布中的手写、图片、文本，并根据笔记内容回答问题，总结要点。本功能需要搜集您的手写笔记、图片以及文本信息。本功能需联网进行使用。</string>
+    <string name="handwrite_ai_qa_dialog_title">手写笔记AI问答</string>
     <string name="handwrite_description">Handwritten note</string>
     <string name="handwrite_description_window">Handwriting window</string>
     <string name="handwrite_downloading">笔记正在下载中，请稍后</string>
@@ -1281,6 +1295,8 @@
     <string name="hide_bottom_view_on_scroll_behavior">miuix.android.miracle.behavior.HideBottomViewOnScrollBehavior</string>
     <string name="hint_cannot_view_hidden_note_content">"Can't view content in hidden notes"</string>
     <string name="hint_folder_name">请输入文件夹名称</string>
+    <string name="hint_handwrite_pages_truncated">这篇笔记共 %1$d 页，内容较多，这次先看了前 %2$d 页。想看后面的，直接跟我说“从第几页开始”就行。</string>
+    <string name="hint_handwrite_pages_truncated_range">内容较多，这次从第 %1$d 页看到了第 %2$d 页（共 %3$d 页）。想接着往后看，跟我说“从第几页开始”就行。</string>
     <string name="hint_note_title">标题</string>
     <string name="hint_template_brainstorm_not_brainstorm">内容可能不是脑暴讨论，纪要仅供参考。</string>
     <string name="hint_template_classroom_not_class">内容可能不是课堂录音，笔记仅供参考。</string>
@@ -2824,6 +2840,7 @@ Allow Notes to record audio."</string>
     <string name="todo_edit_btn_done">Done</string>
     <string name="todo_edit_btn_today">Today</string>
     <string name="todo_edit_btn_tomorrow">Tomorrow</string>
+    <string name="todo_entry_guide">“待办”入口移到这里了</string>
     <string name="todo_event_description_a_week_ago">%1$d week ago</string>
     <string name="todo_event_description_a_week_later">In %1$d week</string>
     <string name="todo_event_description_day_after_tomorrow">In %1$d days</string>
