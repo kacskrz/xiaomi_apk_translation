@@ -156,7 +156,7 @@
     <string name="allow">Erlauben</string>
     <string name="allow_current">Einmal zulassen</string>
     <string name="already_add">%s zu deinem Startbildschirm hinzugefügt</string>
-    <string name="am">morgens</string>
+    <string name="am">AM</string>
     <string name="android.credentials.TYPE_PASSWORD_CREDENTIAL">Passwort</string>
     <string name="androidx.credentials.TYPE_PUBLIC_KEY_CREDENTIAL">Passkey</string>
     <string name="annotation_save_btn_dont_save">Nicht speichern</string>
@@ -317,6 +317,8 @@ Toggle deaktivieren, um das Synchronisieren anzuhalten"</string>
     <string name="btn_copied">Kopiert</string>
     <string name="btn_copy">Kopieren</string>
     <string name="btn_open">Öffnen</string>
+    <string name="calendar_date_picker_a11y_next_month">Zum nächsten Monat wechseln</string>
+    <string name="calendar_date_picker_a11y_prev_month">Zum vorherigen Monat wechseln</string>
     <string name="call_notification_answer_action">Annehmen</string>
     <string name="call_notification_answer_video_action">Video</string>
     <string name="call_notification_decline_action">Ablehnen</string>
@@ -591,7 +593,7 @@ Toggle deaktivieren, um das Synchronisieren anzuhalten"</string>
     <string name="date_picker_label_day" />
     <string name="date_picker_label_month" />
     <string name="date_picker_label_year" />
-    <string name="date_picker_lunar">Traditioneller chinesischer Kalender</string>
+    <string name="date_picker_lunar">Chinesischer Kalender (trad.)</string>
     <string name="date_time_picker_dialog_title">Datum und Uhrzeit festlegen</string>
     <string name="decompressed_files">Entpackte Dateien</string>
     <string name="deeplink_intrercept_hint">Dieses Popup wird das Öffnen einer App vorschlagen.</string>
@@ -785,8 +787,8 @@ Toggle deaktivieren, um das Synchronisieren anzuhalten"</string>
     <string name="enter_developer_mode">Entwicklermodus öffnen</string>
     <string name="enter_incongnito_mode">Inkognito-Modus einschalten</string>
     <string name="enter_news_by_pull_down">Loslassen zum Öffnen des Inhaltsfeeds</string>
-    <string name="eras_ad">n. Chr.</string>
-    <string name="eras_bc">v. Chr.</string>
+    <string name="eras_ad">u. Z.</string>
+    <string name="eras_bc">v. u. Z.</string>
     <string name="error_a11y_label">Fehler: ungültig</string>
     <string name="error_filename_too_long">Der eingegebene Dateiname ist zu lang.</string>
     <string name="error_folder_already_exists">Diese Datei ist bereits vorhanden</string>
@@ -925,6 +927,7 @@ Toggle deaktivieren, um das Synchronisieren anzuhalten"</string>
     <string name="fling_on_border_gesture_hint">In den Einstellungen kann dieser Geste eine Funktion zugewiesen werden</string>
     <string name="fm_guide_btn">Verstanden</string>
     <string name="fm_guide_msg">Sie können jetzt lokale Videos, Lieder und Bilder mit dem Mi Browser verwalten!</string>
+    <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -936,8 +939,8 @@ Toggle deaktivieren, um das Synchronisieren anzuhalten"</string>
     <string name="fmt_date_numeric_month">M</string>
     <string name="fmt_date_numeric_month_day">d.M.</string>
     <string name="fmt_date_numeric_year">yyyy</string>
-    <string name="fmt_date_numeric_year_month">M-yyyy</string>
-    <string name="fmt_date_numeric_year_month_day">d-M-yyyy</string>
+    <string name="fmt_date_numeric_year_month">M.yyyy</string>
+    <string name="fmt_date_numeric_year_month_day">d.M.yyyy</string>
     <string name="fmt_date_short_month">MMM</string>
     <string name="fmt_date_short_month_day">d. MMM</string>
     <string name="fmt_date_short_year_month">MMM yyyy</string>
@@ -947,7 +950,7 @@ Toggle deaktivieren, um das Synchronisieren anzuhalten"</string>
     <string name="fmt_date_timezone">D z</string>
     <string name="fmt_date_year">yyyy</string>
     <string name="fmt_time">T</string>
-    <string name="fmt_time_12hour">"h 'o''clock'"</string>
+    <string name="fmt_time_12hour">"h 'o''Uhr'"</string>
     <string name="fmt_time_12hour_minute">h:mm</string>
     <string name="fmt_time_12hour_minute_pm">h:mm a</string>
     <string name="fmt_time_12hour_minute_second">h:mm:ms</string>
@@ -955,7 +958,7 @@ Toggle deaktivieren, um das Synchronisieren anzuhalten"</string>
     <string name="fmt_time_12hour_minute_second_millis_pm">h:mm:ss.S a</string>
     <string name="fmt_time_12hour_minute_second_pm">h:mm:ss a</string>
     <string name="fmt_time_12hour_pm">ha</string>
-    <string name="fmt_time_24hour">"H 'o''clock'"</string>
+    <string name="fmt_time_24hour">"H 'o''Uhr'"</string>
     <string name="fmt_time_24hour_minute">H:mm</string>
     <string name="fmt_time_24hour_minute_second">H:mm:ss</string>
     <string name="fmt_time_24hour_minute_second_millis">H:mm:ss.S</string>
@@ -1439,14 +1442,15 @@ Diese Seite jetzt verlassen?"</string>
     <string name="miuix_accessibility_title">Titel</string>
     <string name="miuix_appcompat_accessibility_collapse_state">Eingeklappt</string>
     <string name="miuix_appcompat_accessibility_expand_state">Erweitert</string>
-    <string name="miuix_appcompat_accessibility_finish_edit_action_mode">Bearbeitungsmodus beenden</string>
+    <string name="miuix_appcompat_accessibility_finish_edit_action_mode">Bearbeitungsmodus verlassen</string>
     <string name="miuix_appcompat_accessibility_new_message">Neue Benachrichtigung</string>
-    <string name="miuix_appcompat_accessibility_start_edit_action_mode">Bearbeitungsmodus starten</string>
+    <string name="miuix_appcompat_accessibility_start_edit_action_mode">Bearbeitungsmodus aufrufen</string>
     <string name="miuix_appcompat_action_mode_deselect_all">Auswahl aufheben</string>
-    <string name="miuix_appcompat_action_mode_select_all">Alles auswählen</string>
-    <string name="miuix_appcompat_action_mode_title_empty">Elemente auswählen</string>
+    <string name="miuix_appcompat_action_mode_select_all">Alle auswählen</string>
+    <string name="miuix_appcompat_action_mode_title_empty">Gegenstände auswählen</string>
+    <string name="miuix_appcompat_action_sheet_default_message">Auswählen</string>
     <string name="miuix_appcompat_actionbar_immersion_button_more_description">Mehr</string>
-    <string name="miuix_appcompat_cancel_description">Abbruch</string>
+    <string name="miuix_appcompat_cancel_description">Abbrechen</string>
     <string name="miuix_appcompat_confirm_description">Bestätigen</string>
     <string name="miuix_appcompat_delete_description">Löschen</string>
     <string name="miuix_appcompat_deselect_all">Auswahl aufheben</string>
@@ -1454,8 +1458,8 @@ Diese Seite jetzt verlassen?"</string>
     <string name="miuix_appcompat_edit">Bearbeiten</string>
     <string name="miuix_appcompat_search_action_mode_cancel">Abbrechen</string>
     <string name="miuix_appcompat_search_input_description">Suchen</string>
-    <string name="miuix_appcompat_select_all">Alles auswählen</string>
-    <string name="miuix_appcompat_select_all_description">Alles auswählen</string>
+    <string name="miuix_appcompat_select_all">Alle auswählen</string>
+    <string name="miuix_appcompat_select_all_description">Alle auswählen</string>
     <string name="miuix_appcompat_select_item">Elemente auswählen</string>
     <string name="miuix_appcompat_show_dialog_description">Pop-up-Fenster</string>
     <string name="miuix_bottom_sheet_accessibility_scroll_down_to_close">Zum Schließen nach unten wischen</string>
@@ -1469,6 +1473,7 @@ Diese Seite jetzt verlassen?"</string>
     <string name="miuix_bottom_sheet_accessibility_switch_to_half_screen">Zum halben Bildschirm wechseln</string>
     <string name="miuix_bottom_sheet_accessibility_switch_to_maximized">Maximieren</string>
     <string name="miuix_bottom_sheet_accessibility_switch_to_minimized">Minimieren</string>
+    <string name="miuix_popup_show_description">Pop-up-Fenster</string>
     <string name="miuix_popup_window_default_title">Pop-up-Fenster</string>
     <string name="miuix_progressbar_loading">Indlæser</string>
     <string name="miuix_sbl_tracking_progress_labe_pull_to_refresh">Zum Aktualisieren nach unten ziehen</string>
@@ -2000,7 +2005,7 @@ Diese Seite jetzt verlassen?"</string>
     <string name="pick_file">Dateien auswählen</string>
     <string name="ping_test_title">Netzwerkverzögerung</string>
     <string name="players_still_play">&lt;font color=\"#ff2458\">%s&lt;/font> der Gamer mögen diese auch</string>
-    <string name="pm">abends</string>
+    <string name="pm">PM</string>
     <string name="pop_up_tab_operation_add_tab_talkback">Neuer Tab</string>
     <string name="pop_up_tab_operation_delete_tab">Diesen Tab schließen</string>
     <string name="popu_menu_item_eidt_shortcut">Verknüpfung bearbeiten</string>
@@ -2659,9 +2664,9 @@ Einige Websites verwenden Ihren vorherigen Browserverlauf nicht, um ihre Werbung
     <string name="time_picker_dialog_minute_second_separator">:</string>
     <string name="time_picker_dialog_pm">PM</string>
     <string name="time_picker_dialog_second_subsecond_separator">.</string>
-    <string name="time_picker_dialog_title">Uhrzeit einstellen</string>
-    <string name="time_picker_label_hour">Std</string>
-    <string name="time_picker_label_minute">Min.</string>
+    <string name="time_picker_dialog_title">Zeit einstellen</string>
+    <string name="time_picker_label_hour">H</string>
+    <string name="time_picker_label_minute">M</string>
     <string name="tip_drag">Lange drücken zum Bearbeiten und Ziehen zum sortieren.</string>
     <string name="tip_not_support_external_sdcard_modify">Auf der SD-Karte gespeicherte Dateien können nicht bearbeitet werden</string>
     <string name="tip_sync_disabled_by_incognito">Elemente können im Unsichtbar-Modus nicht synchronisiert werden.</string>
